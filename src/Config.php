@@ -82,7 +82,7 @@ class Config
             $s->put('admin_entry_default', $s_admin_entry_default);
 
             # services
-            foreach (Utils::getServices() as $service_id => $service) {
+            foreach (Utils::getServices() as $service) {
                 if (is_subclass_of($service, Service::class)) {
                     $o = new $service();
                     $o->saveSettings();
