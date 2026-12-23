@@ -1,3 +1,8 @@
+kUtRL 2026.12.23
+===========================================================
+* [new] Links of wiki contents can be kept long, choose "Disabled" as contents service (#2)
+* [refactor] Apply Rector suggestions
+
 kUtRL 2026.11.23
 ===========================================================
 * [new] Short links for an AI assistant connected with ClaudetteMcp (list_short_links, create_short_link)
