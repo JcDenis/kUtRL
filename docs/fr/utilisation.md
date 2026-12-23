@@ -110,7 +110,7 @@ Deux widgets sont disponibles dans **Apparence du blog › Widgets** :
 ## Balises de thème et contenus
 
 - Les balises `EntryKutrl`, `EntryAuthorKutrl`, `CommentAuthorKutrl`, `CommentPostKutrl`, `AttachmentKutrl` et `MediaKutrl` affichent le lien court de l'adresse concernée ; chacune a une balise `…KutrlIf` pour la tester. Ajoutez `disable_kutrl="1"` à une balise pour désactiver la réduction à cet endroit.
-- Les liens écrits en syntaxe wiki dans les billets et les commentaires sont réduits automatiquement avec le service choisi pour les **Contenus**.
+- Les liens écrits en syntaxe wiki dans les billets et les commentaires sont réduits automatiquement avec le service choisi pour les **Contenus**. Choisissez **Désactivé·e** dans cette liste pour garder les liens longs.
 
 ## Préférences
 

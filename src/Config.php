@@ -306,7 +306,7 @@ class Config
                                 (new Label($chk_wiki_service . __('Contents:'), Label::OUTSIDE_LABEL_BEFORE))
                                     ->for('s_wiki_service'),
                                 (new Select('s_wiki_service'))
-                                    ->items(Combo::servicesCombo())
+                                    ->items(Combo::servicesCombo(true))
                                     ->default($s_wiki_service),
                             ]),
                         (new Note())
